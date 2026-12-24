@@ -1,0 +1,134 @@
+/* ==========================================================================
+   Print — mainly for the Sample Submission Checklist
+   ========================================================================== */
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+    padding: 0 !important;
+  }
+
+  .skip-link,
+  .utility,
+  .site-header,
+  .site-footer,
+  .mobile-bar,
+  .cookie-banner,
+  .cta-band,
+  .aside,
+  .no-print,
+  .breadcrumbs {
+    display: none !important;
+  }
+
+  .page-hero {
+    padding: 0 0 14px !important;
+    border: 0 !important;
+    background: none !important;
+  }
+
+  .page-hero::before,
+  .page-hero::after {
+    display: none !important;
+  }
+
+  .page-hero__title {
+    font-size: 22pt !important;
+    color: #000 !important;
+  }
+
+  .page-hero__title em {
+    color: #000 !important;
+  }
+
+  .page-hero__lead {
+    margin-top: 8px !important;
+    font-size: 10.5pt !important;
+    line-height: 1.5 !important;
+    color: #222 !important;
+  }
+
+  .page-hero .eyebrow {
+    display: none !important;
+  }
+
+  .section {
+    padding: 14px 0 0 !important;
+  }
+
+  .container {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
+  .with-aside {
+    display: block !important;
+  }
+
+  .checklist-card {
+    padding: 18px 20px !important;
+    border: 1.5px solid #000 !important;
+    border-radius: 0 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+
+  .checklist-card__seal,
+  .checklist-card h2::after {
+    display: none !important;
+  }
+
+  .checklist-card__head {
+    border-bottom-color: #000 !important;
+  }
+
+  .checklist-card__kicker,
+  .checklist-group h3 {
+    color: #000 !important;
+  }
+
+  .checklist-card__head h2,
+  .checklist li {
+    color: #000 !important;
+  }
+
+  .checklist li {
+    font-size: 10.5pt !important;
+    break-inside: avoid;
+  }
+
+  .checklist-group {
+    margin-top: 14px !important;
+    break-inside: avoid;
+  }
+
+  .checklist {
+    gap: 7px !important;
+  }
+
+  .checklist__box {
+    border-color: #000 !important;
+  }
+
+  .checklist-card__foot {
+    margin-top: 16px !important;
+    color: #333 !important;
+  }
+
+  .content-note,
+  .skip-link {
+    display: none !important;
+  }
+
+  a {
+    color: #000 !important;
+    text-decoration: none !important;
+  }
+}
