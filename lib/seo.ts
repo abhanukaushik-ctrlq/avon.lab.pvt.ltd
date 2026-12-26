@@ -57,7 +57,7 @@ export function pageMetadata({
   return base;
 }
 
-const LOGO_URL = abs("/icon.svg");
+const LOGO_URL = abs("/logo.png");
 
 export function organizationSchema() {
   return {

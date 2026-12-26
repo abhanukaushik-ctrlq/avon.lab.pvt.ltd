@@ -106,7 +106,9 @@
   width: 40px;
   height: 40px;
   flex: none;
-  color: var(--forest);
+  display: block;
+  object-fit: contain;
+  border-radius: 10px;
 }
 
 .brand__text {
